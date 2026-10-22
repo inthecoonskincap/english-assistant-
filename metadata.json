@@ -1,0 +1,6 @@
+{
+  "name": "My English Assistant",
+  "description": "Minimalist English-Portuguese writing and grammar tool with professional polish, casual fluency, and an interactive grammar coach.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
